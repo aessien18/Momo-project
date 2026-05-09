@@ -13,6 +13,12 @@ def momo():
             user_pin = int(input("Pin: "))
             if user_pin == pin:
                 print("Your balance is ", amount)
+            else:
+                print("Incorrect Pin")
+        else:
+            print("Invalid Option")
+    else:
+        print("Invalid USSD CODE")
 
 
 momo()
